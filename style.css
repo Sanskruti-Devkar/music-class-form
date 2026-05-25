@@ -1,0 +1,113 @@
+#head{
+	
+	font-size:30px;
+	color:#87CEEB;
+	font-family: UnifrakturMaguntia, cursive;
+}
+.all{
+	width:90%;
+	background-color:#40E0D0;
+	margin-left:60px;
+	float:left;
+	margin-top:0px;
+	border-radius:10px;
+}
+.fName{
+	padding:10px 80px 10px 10px;
+	margin-left:30px;
+}
+.Name{
+	padding:10px 80px 10px 10px;
+	margin-left:45px;
+	margin-top:20px;
+
+}
+.dob{
+		margin-top:40px;
+	padding:10px 80px 10px 10px;
+	margin-left:15px;
+}
+.no{
+		margin-top:40px;
+	padding:10px 80px 10px 10px;
+	margin-left:20px;
+}
+.email{
+	margin-left:45px;
+	padding:10px 80px 10px 10px;
+	margin-top:40px;
+}
+.add{
+	margin-top:40px;
+	padding:10px 80px 10px 10px;
+	margin-left:66px;
+}
+#name{
+	margin-left:10px;
+}
+#two{
+	margin-left:40px;
+}
+.pic{
+	margin-bottom:px;
+	height:595px;
+	
+}
+.img{
+	height:367px;
+	margin-top:10px;
+	width:71%;
+	
+}
+/*second form*/
+#inf{
+	margin:20px;
+	margin-bottom:80px;
+}
+.box{
+	margin-left:26px;
+	margin-bottom:40px;
+	padding:10px 190px 10px 20px;
+}.box1{
+	margin-left:36px;
+	margin-bottom:40px;
+	padding:10px 190px 10px 20px;
+}
+.box2{
+	margin-left:24px;
+	margin-bottom:40px;
+	padding:10px 190px 10px 20px;
+}
+.box3{
+	margin-left:67px;
+	margin-bottom:40px;
+	padding:10px 190px 10px 20px;
+}
+.box4{
+	margin-left:63px;
+	margin-bottom:40px;
+	padding:10px 190px 10px 20px;
+}
+.mix{
+	float:right;
+	margin-right:30px;
+	
+}
+.game{
+	height:509px;
+	margin-left:30px;
+	margin-top:59px;
+	float:left;
+}
+#form{
+	font-size:35px;
+	 font-family: Dancing Script, cursive;
+	 color:indigo;
+
+}
+.merge{
+	background-color:violet;
+	height:600px;
+	width:86%;
+	margin-left:100px;
+}
